@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Heart, Users, Award, BookOpen, Target, Eye, Lightbulb, Star } from "lucide-react"
+import PlayfulIcon from "@/components/PlayfulIcons"
+import AnimatedBackground from "@/components/AnimatedBackground"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -13,8 +15,10 @@ export default function About() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-pink-50 via-purple-50 to-indigo-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative bg-gradient-to-br from-pink-50 via-purple-50 to-indigo-50 py-20 overflow-hidden">
+        <AnimatedBackground />
+        <div className="absolute inset-0 bg-white/40"></div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
               About Mom's Place
